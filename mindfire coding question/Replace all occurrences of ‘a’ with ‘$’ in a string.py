@@ -1,0 +1,5 @@
+string=input("Enter a number: ")
+string=string.replace('a','$')
+string=string.replace('A','$')
+print("modified string: ")
+print(string)
